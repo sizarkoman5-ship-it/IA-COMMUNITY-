@@ -1,0 +1,6 @@
+{
+  "name": "مدار — محطة العمل الإبداعية",
+  "description": "محطة عمل إبداعية موحدة مدعومة بالذكاء الاصطناعي لإنشاء المستندات، الصور، الفيديو، التطبيقات، الموسيقى، المواقع، والألعاب مع مساعد ذكي مركزي وحفظ تلقائي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
